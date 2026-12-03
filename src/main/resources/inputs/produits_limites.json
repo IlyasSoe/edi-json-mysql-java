@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "nom": "Produit gratuit",
+    "prix": 0.0,
+    "description": ""
+  },
+  {
+    "id": 2147483647,
+    "nom": "Id maximal (int)",
+    "prix": 0.01,
+    "description": "Valeur limite de l'entier"
+  },
+  {
+    "id": 300,
+    "nom": "Prix élevé",
+    "prix": 99999999.99,
+    "description": "Cas limite pour le double"
+  },
+  {
+    "id": 400,
+    "nom": "Caractères spéciaux \"é\" & <test>",
+    "prix": 12.5,
+    "description": "Guillemets, accents, retour\\nligne"
+  }
+]

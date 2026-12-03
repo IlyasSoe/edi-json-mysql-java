@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nom": "Clavier mécanique",
+    "prix": 349.9,
+    "description": "Clavier AZERTY rétroéclairé, switches rouges"
+  },
+  {
+    "id": 2,
+    "nom": "Souris sans fil",
+    "prix": 129.5,
+    "description": "Souris optique 1600 DPI, USB nano-récepteur"
+  },
+  {
+    "id": 3,
+    "nom": "Écran 24 pouces",
+    "prix": 1499.0,
+    "description": "Moniteur Full HD IPS, 75 Hz"
+  },
+  {
+    "id": 4,
+    "nom": "Casque audio",
+    "prix": 289.99,
+    "description": "Casque Bluetooth avec réduction de bruit"
+  },
+  {
+    "id": 5,
+    "nom": "Webcam HD",
+    "prix": 199.0,
+    "description": "Webcam 1080p avec microphone intégré"
+  },
+  {
+    "id": 6,
+    "nom": "Disque SSD 512 Go",
+    "prix": 599.0,
+    "description": "SSD NVMe M.2, lecture 3200 Mo/s"
+  },
+  {
+    "id": 7,
+    "nom": "Clé USB 64 Go",
+    "prix": 59.9,
+    "description": "Clé USB 3.0 compacte"
+  },
+  {
+    "id": 8,
+    "nom": "Câble HDMI 2 m",
+    "prix": 39.0,
+    "description": "Câble HDMI 2.0 haute vitesse"
+  },
+  {
+    "id": 9,
+    "nom": "Hub USB-C",
+    "prix": 249.0,
+    "description": "Hub 6 ports : HDMI, USB 3.0, lecteur SD"
+  },
+  {
+    "id": 10,
+    "nom": "Sac à dos portable",
+    "prix": 219.5,
+    "description": "Sac pour ordinateur 15,6 pouces, imperméable"
+  },
+  {
+    "id": 11,
+    "nom": "Tapis de souris XL",
+    "prix": 79.0,
+    "description": "Tapis antidérapant 80x30 cm"
+  },
+  {
+    "id": 12,
+    "nom": "Enceinte Bluetooth",
+    "prix": 329.0,
+    "description": "Enceinte portable étanche, 12 h d'autonomie"
+  },
+  {
+    "id": 13,
+    "nom": "Chargeur 65W",
+    "prix": 179.9,
+    "description": "Chargeur rapide USB-C GaN"
+  },
+  {
+    "id": 14,
+    "nom": "Routeur Wi-Fi 6",
+    "prix": 699.0,
+    "description": "Routeur double bande AX1800"
+  },
+  {
+    "id": 15,
+    "nom": "Support ordinateur",
+    "prix": 99.0,
+    "description": "Support aluminium réglable en hauteur"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 100,
+    "nom": "Clavier mécanique",
+    "prix": 349.9,
+    "description": "Clavier AZERTY rétroéclairé, switches rouges"
+  },
+  {
+    "id": 20,
+    "nom": "Souris sans fil",
+    "prix": 129.5,
+    "description": "Souris optique 1600 DPI, USB nano-récepteur"
+  },
+  {
+    "id": 30,
+    "nom": "Écran 24 pouces",
+    "prix": 1499.0,
+    "description": "Moniteur Full HD IPS, 75 Hz"
+  }
+]

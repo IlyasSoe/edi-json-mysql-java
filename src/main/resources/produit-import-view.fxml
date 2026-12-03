@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15.0" prefWidth="780.0" prefHeight="580.0"
+      xmlns="http://javafx.com"
+      xmlns:fx="http://javafx.com"
+      fx:controller="org.example.ProduitImportController">
+
+    <padding>
+        <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+    </padding>
+
+    <GridPane hgap="10.0" vgap="10.0">
+        <columnConstraints>
+            <ColumnConstraints minWidth="160.0"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+            <ColumnConstraints minWidth="100.0"/>
+        </columnConstraints>
+
+        <Label text="Dossier JSON (inputs) :" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="txtDossierInput" text="src/main/resources/inputs"
+                   GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Button text="Parcourir..." onAction="#onChoisirDossier" maxWidth="Infinity"
+                GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+
+        <Label text="Fichier DB (.properties) :" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="txtDbProperties" text="src/main/resources/db/db.properties"
+                   GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+    </GridPane>
+
+    <Separator/>
+
+    <HBox spacing="12.0" alignment="CENTER_LEFT">
+        <Button fx:id="btnLireJson" text="1. Lire &amp; Parser les JSON"
+                onAction="#onLireJson"
+                style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+        <Button fx:id="btnInsererDb" text="2. Insérer en Base de Données"
+                onAction="#onInsererDb" disable="true"
+                style="-fx-background-color: #16a34a; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+        <Button text="Vider la liste" onAction="#onViderListe"/>
+    </HBox>
+
+    <Label text="Aperçu des produits chargés :"/>
+    <TableView fx:id="tableProduits" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="70.0"/>
+            <TableColumn fx:id="colNom" text="Nom" prefWidth="200.0"/>
+            <TableColumn fx:id="colPrix" text="Prix" prefWidth="100.0"/>
+            <TableColumn fx:id="colDescription" text="Description" prefWidth="350.0"/>
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN"/>
+        </columnResizePolicy>
+    </TableView>
+
+    <Label text="Journal d'activité :"/>
+    <TextArea fx:id="txtLogs" editable="false" prefRowCount="5"
+              promptText="Journal des opérations..."/>
+
+</VBox>
